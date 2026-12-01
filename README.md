@@ -1,6 +1,10 @@
-# noqeri-log
+# Trace ()
 
-Part of the Noqeri project ecosystem.
+**Logging and tracing.**
+
+## Overview
+
+Trace provides structured logging, diagnostics, tracing, filtering, and output integration.
 
 ## License
 
