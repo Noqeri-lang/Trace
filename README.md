@@ -1,4 +1,4 @@
-# Trace ()
+# Trace (noqeri-log)
 
 **Logging and tracing.**
 
